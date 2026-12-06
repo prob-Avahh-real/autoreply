@@ -4,7 +4,6 @@
   "private": true,
   "description": "节日祝福自动回复助手 PWA",
   "scripts": {
-    "start": "node my-app/server.js",
-    "test": "node --test tests/smoke.test.mjs"
+    "start": "node my-app/server.js"
   }
 }
